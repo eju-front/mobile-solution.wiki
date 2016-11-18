@@ -17,6 +17,6 @@
 
 [开发 Cordova_ios 插件](开发cordova ios插件)
 
-[Android 设备 ID 研究](android-deviceid)
+[Android 设备 ID 调研](android-deviceid)
 
 [iOS 设备 ID 调研](Ios deviceid)
