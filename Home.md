@@ -19,4 +19,4 @@
 
 [Android 设备 ID 研究](android-deviceid)
 
-[iOS 设备ID调研](Ios deviceid)
+[iOS 设备 ID 调研](Ios deviceid)
