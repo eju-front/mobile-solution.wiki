@@ -1,7 +1,7 @@
 Welcome to the mobile-solution wiki!
 # 房金所移动端问题解决方案
 
-## 解决方案
+## 解决方案(cordova)
 
 [设备信息](sln-device)  
 
