@@ -14,7 +14,7 @@ Welcome to the mobile-solution wiki!
 
 [安装 Cordova](install-cordova)
 
-[开发 Cordova 插件](develop-cordova-plugin)
+[开发 Cordova_Android 插件](develop-cordova-plugin)
 
 [开发 Cordova_ios 插件](开发cordova ios插件)
 
