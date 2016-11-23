@@ -10,3 +10,4 @@
  - [Android 设备 ID 调研](android-deviceid)
  - [iOS 设备 ID 调研](ios-deviceid)
 - CI
+ - [使用Jenkins进行iOS的持续集成](使用Jenkins进行iOS的持续集成)
