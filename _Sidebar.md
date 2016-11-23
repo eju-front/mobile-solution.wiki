@@ -9,3 +9,4 @@
  - [开发 Cordova iOS 插件](开发cordova-ios插件)
  - [Android 设备 ID 调研](android-deviceid)
  - [iOS 设备 ID 调研](ios-deviceid)
+- CI
