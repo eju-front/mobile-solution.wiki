@@ -122,8 +122,8 @@ $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.jenkins.plist
      bundleIdentifier="com.cric"
 
      # 蒲公英账号配置
-     uKey="dc9224a11b6c34aa2c0dd7dfa951264d"
-     apiKey="26d1d1065c103040309ffb58ef350feb"
+     uKey="替换"
+     apiKey="替换"
      password="替换"
 
      #build文件夹路径
@@ -181,8 +181,8 @@ $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.jenkins.plist
      bundleIdentifier="com.cric"
 
      # 蒲公英账号配置
-     uKey="dc9224a11b6c34aa2c0dd7dfa951264d"
-     apiKey="26d1d1065c103040309ffb58ef350feb"
+     uKey="替换"
+     apiKey="替换"
      password="替换"
      ```
 
