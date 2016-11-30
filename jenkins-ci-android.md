@@ -1,4 +1,4 @@
-# 使用Jenkins进行自动打包
+# 使用 Jenkins 进行 Android 的持续集成
 
 ## 安装
 
