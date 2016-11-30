@@ -21,6 +21,8 @@
 
 [Android 设备 ID 调研](android-deviceid)
 
+[Android多渠道打包](Android多渠道打包)
+
 [iOS 设备 ID 调研](Ios deviceid)
 
 [ios自动打包命令行工具](ios自动打包命令行工具)
