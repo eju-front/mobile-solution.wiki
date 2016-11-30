@@ -8,6 +8,8 @@
 
 [应用内下载](sln-download)
 
+[Jenkins_iOS集成](使用Jenkins进行iOS的持续集成)
+
 
 ## 相关文档
 
