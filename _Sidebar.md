@@ -13,4 +13,4 @@
  - [使用Jenkins进行iOS的持续集成](使用Jenkins进行iOS的持续集成)
  - [使用 Jenkins 进行 Android 的持续集成](jenkins-ci-android)
 - 自动打包
- - [ios自动打包命令行工具]()
+ - [ios自动打包命令行工具](ios自动打包命令行工具)
