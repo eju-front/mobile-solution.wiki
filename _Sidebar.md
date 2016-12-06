@@ -3,6 +3,7 @@
  - [设备信息](sln-device)
  - [拍照](sln-camera)
  - [应用内下载](sln-download)
+ - [有关Android 的开机启动权限](有关Android-的开机启动权限)
 - Related Documents
  - [安装 Cordova](install-cordova)
  - [开发 Cordova Android 插件](develop-cordova-plugin)
