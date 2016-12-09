@@ -1,6 +1,6 @@
 # 设计框架
 
-![framework](mobile-solution/router/router.jpg)
+![framework](./router/router.jpg)
 
 ##### ViewMap：
 
