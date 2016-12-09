@@ -1,6 +1,6 @@
 # 设计框架
 
-![framework](./raw/master/router/router.jpg)
+![framework](https://raw.githubusercontent.com/eju-front/mobile-solution/master/router/router.jpg)
 
 ##### ViewMap：
 
