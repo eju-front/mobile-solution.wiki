@@ -1,6 +1,6 @@
 # 设计框架
 
-![framework](./master/router/router.jpg)
+![framework](./raw/master/router/router.jpg)
 
 ##### ViewMap：
 
