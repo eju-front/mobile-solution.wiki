@@ -1,13 +1,19 @@
-# Router
+# 设计框架
 
-Android端动态路由跳转方案，替代默认的Activity/Fragment跳转方式。
+![framework](mobile-solution/router/router.jpg)
 
-通过viewmap.xml快速替换目标页面来避免更新APP。
+##### ViewMap：
 
-支持跳转方式如下：
+Reader：viewmap读取，包括检查、备份、更新、回滚。
 
- 1. H5 <-> H5
- 2. Native <-> Native
- 3. H5 <-> Native
+Parser：viewmap解析工具。
 
-请参照[wiki](http://git.eju-inc.com/sdk-router/sdk-android/wikis/home)获得更多信息。
+##### Router：
+
+Navigator：控制跳转流程、跳转逻辑。
+
+ParamAdapter：处理跳转过程中的参数。
+
+Exception：异常处理。
+
+Util：各种工具类。
